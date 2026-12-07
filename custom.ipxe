@@ -23,7 +23,7 @@ boot http://192.168.8.1/usb/utils/memdisk_uefi.elf http://192.168.8.1/usb/isos/a
 || goto custom_exit
 
 :option_three
-boot http://192.168.8.1/usb/utils/memdisk_uefi.elf http://192.168.8.1/usb/isos/SeaToolsBootable.raw pause
+boot http://192.168.8.1/usb/utils/memdisk_uefi.elf http://192.168.8.1/usb/isos/SeaToolsBootable.img pause
 || goto custom_exit
 
 
