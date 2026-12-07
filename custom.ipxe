@@ -4,10 +4,11 @@
 ###
 
 :custom
-menu Activ@ Recovery
+menu Custom Boot Options
 item --gap This is the first sub menu
-item option_one ${space} LiveCD (Linux - broken)
-item option_two ${space} BootCD (WinPE)
+item option_one ${space} Activ@ LiveCD (Linux - broken)
+item option_two ${space} Active@ BootCD (WinPE)
+item option_three ${space} SeaTools Bootable
 choose custom_choice || goto custom_exit
 echo ${cls}
 goto ${custom_choice}
@@ -19,6 +20,10 @@ boot http://192.168.8.1/usb/utils/memdisk_uefi.elf http://192.168.8.1/usb/isos/a
 
 :option_two
 boot http://192.168.8.1/usb/utils/memdisk_uefi.elf http://192.168.8.1/usb/isos/activeat_BootCD.iso iso
+|| goto custom_exit
+
+:option_three
+boot http://192.168.8.1/usb/utils/memdisk_uefi.elf http://192.168.8.1/usb/isos/SeaToolsBootable.vhd harddisk
 || goto custom_exit
 
 
