@@ -9,6 +9,7 @@ item --gap This is the first sub menu
 item option_one ${space} Activ@ LiveCD (Linux - broken)
 item option_two ${space} Active@ BootCD (WinPE)
 item option_three ${space} SeaTools Bootable
+item option_four ${space} TinyCorePlus
 choose custom_choice || goto custom_exit
 echo ${cls}
 goto ${custom_choice}
@@ -23,7 +24,11 @@ boot http://192.168.8.1/usb/utils/memdisk_uefi.elf http://192.168.8.1/usb/isos/a
 || goto custom_exit
 
 :option_three
-boot http://192.168.8.1/usb/utils/memdisk_uefi.elf http://192.168.8.1/usb/isos/SeaToolsBootable.img pause
+boot http://192.168.8.1/usb/utils/memdisk_uefi.elf http://192.168.8.1/usb/isos/SeaToolsBootable.img 
+|| goto custom_exit
+
+:option_four
+boot http://192.168.8.1/usb/utils/memdisk_uefi.elf http://tinycorelinux.net/17.x/x86/release/CorePlus-current.iso iso
 || goto custom_exit
 
 
