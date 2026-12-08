@@ -10,7 +10,7 @@ item option_one ${space} Activ@ LiveCD (Linux - broken)
 item option_two ${space} Active@ BootCD (WinPE)
 item option_three ${space} SeaTools Bootable
 #item option_four ${space} TinyCorePlus
-item option_five ${space} TinyCorePlus memdisk
+item option_five ${space} TinyCorePlus-memdisk
 choose custom_choice || goto custom_exit
 echo ${cls}
 goto ${custom_choice}
